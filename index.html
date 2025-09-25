@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee Shop</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* ---------------- NAVBAR ---------------- */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: rgb(218, 178, 125);
+      padding: 15px 5%;
+      flex-wrap: wrap;
+    }
+
+    .nav-left h1 {
+      margin: 0;
+    }
+
+    .nav-right {
+      display: flex;
+      gap: 25px;
+      flex-wrap: wrap;
+      padding: 0;
+      list-style: none;
+    }
+
+    .nav-right li {
+      cursor: pointer;
+    }
+
+    /* ---------------- HERO ---------------- */
+    .first img {
+      width: 100%;
+      height: 80vh;
+      object-fit: cover;
+    }
+
+    .first-left {
+      position: absolute;
+      top: 30%;
+      left: 50%;
+      transform: translateX(-50%);
+      text-align: center;
+      color: white;
+    }
+
+    .first-left h2 {
+      font-weight: bolder;
+    }
+
+    .first-left button {
+      padding: 12px 25px;
+      border-radius: 50px;
+      border: none;
+      background-color: rgb(218, 178, 125);
+      color: white;
+      font-weight: 500;
+      margin: 5px;
+      cursor: pointer;
+    }
+
+    /* ---------------- FEATURES ---------------- */
+    .second {
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .second-main {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .second-main>div {
+      flex: 1 1 200px;
+      max-width: 250px;
+      text-align: center;
+      padding: 15px;
+      border-right: 2px solid rgb(98, 84, 47);
+    }
+
+    .second-main>div:last-child {
+      border: none;
+    }
+
+    .cup1,
+    .cup2,
+    .cup3,
+    .cup4 {
+      background: linear-gradient(to bottom, rgb(232, 170, 13), rgb(229, 197, 114));
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0 auto 15px;
+      color: white;
+      font-size: 1.8rem;
+    }
+
+    /* ---------------- WHY CHOOSE US ---------------- */
+    .third-main {
+      display: flex;
+      flex-wrap: wrap;
+      margin: 60px 0;
+    }
+
+    .third {
+      display: flex;
+      flex: 1;
+      background-color: rgba(114, 7, 7, 0.86);
+      color: white;
+      padding: 20px;
+      align-items: center;
+      min-width: 300px;
+    }
+
+    .third-first {
+      flex: 1;
+    }
+
+    .third-first button {
+      padding: 12px 20px;
+      border-radius: 50px;
+      border: 1px solid black;
+      background: white;
+      color: rgba(114, 7, 7, 0.86);
+      cursor: pointer;
+    }
+
+    .third-img img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .third-second {
+      flex: 1;
+      background-color: rgb(218, 178, 125);
+      text-align: center;
+      padding: 20px;
+      min-width: 300px;
+      color: white;
+    }
+
+    .third-second button {
+      padding: 12px 20px;
+      border-radius: 50px;
+      border: 1px solid white;
+      background: white;
+      color: rgba(114, 7, 7, 0.86);
+      cursor: pointer;
+    }
+
+    /* ---------------- FOURTH SECTION ---------------- */
+    .fourth {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .fourth-right button {
+      padding: 12px 20px;
+      margin: 8px;
+      border-radius: 10px;
+      border: none;
+      background: rgb(218, 178, 125);
+      color: white;
+      cursor: pointer;
+    }
+
+    .scale {
+      display: inline-block;
+      transform: scale(1.1);
+    }
+
+    /* ---------------- RESPONSIVE ---------------- */
+    @media (max-width: 768px) {
+      .first-left {
+        top: 20%;
+        padding: 0 15px;
+      }
+
+      .third-main {
+        flex-direction: column;
+      }
+
+      .second-main {
+        flex-direction: column;
+        gap: 40px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .nav-right {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+        width: 100%;
+        margin-top: 10px;
+      }
+
+      .first-left h2 {
+        font-size: 1.5rem;
+      }
+
+      .second-main>div {
+        max-width: 90%;
+        border-right: none;
+      }
+
+      .third,
+      .third-second {
+        min-width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <div class="nav-left">
+      <h1>Coffee</h1>
+    </div>
+    <ul class="nav-right">
+      <li>Home</li>
+      <li>Menu</li>
+      <li>About</li>
+      <li>Order</li>
+      <li>Contact</li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <div class="first">
+    <img src="coffeeimg1.jpg" alt="">
+    <div class="first-left">
+      <h2>SAVOR THE PERFECT <br>BREW !</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit <br> Dolores, corporis? Ipsam, doloremque voluptates.</p>
+      <button>MENU</button>
+      <button>ORDER</button>
+    </div>
+  </div>
+
+  <!-- FEATURES -->
+  <div class="second">
+    <h2>FEATURES</h2>
+    <div class="second-main">
+      <div class="second1">
+        <div class="cup1">
+          <i class="bi bi-cup-hot-fill"></i>
+        </div>
+        <h3>ESPRESSO</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Et veritatis fugit.</p>
+      </div>
+      <div class="second2">
+        <div class="cup2">
+          <i class="bi bi-cup-hot-fill"></i>
+        </div>
+        <h3>LATTE</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem.</p>
+      </div>
+      <div class="second3">
+        <div class="cup3">
+          <i class="bi bi-cup-hot-fill"></i>
+        </div>
+        <h3>MOCHA</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus laboriosam itaque.</p>
+      </div>
+      <div class="second4">
+        <div class="cup4">
+          <i class="bi bi-cup-hot-fill"></i>
+        </div>
+        <h3>COLD BREW</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus libero aperiam aut at cumque.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- WHY CHOOSE US -->
+  <div class="third-main">
+    <div class="third">
+      <div class="third-first">
+        <h2>WHY CHOOSE <br> US?</h2>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Accusantium numquam odio, atque temporibus.</p>
+        <button>FEEDBACK</button>
+      </div>
+      <div class="third-img">
+        <img src="coffeeimg2.jpg" alt="">
+      </div>
+    </div>
+    <div class="third-second">
+      <div class="third-text2">
+        <p><b>Limited Time Offer</b></p>
+        <h5>50% OFF</h5>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem eaque harum at tempora.</p>
+        <button>Order Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOURTH -->
+  <div class="fourth">
+    <div class="fourth-right">
+      <h3>Morning Happy</h3>
+      <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nulla ipsam laboriosam sint fugiat eum consectetur distinctio ducimus vitae quo.</p>
+      <div class="scale"><button>Coffees</button></div>
+      <button>Brew</button>
+    </div>
+  </div>
+</body>
+
+</html>
